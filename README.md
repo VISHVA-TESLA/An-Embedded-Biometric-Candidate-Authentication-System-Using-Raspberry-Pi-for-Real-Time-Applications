@@ -1,0 +1,2 @@
+# An-Embedded-Biometric-Candidate-Authentication-System-Using-Raspberry-Pi-for-Real-Time-Applications
+This Biometric Candidate Authenticator uses a Raspberry Pi 5 to modernize exams. Fingerprint verification replaces manual entry checks. A barcode scanner links verified students to answer booklets, enabling error-free electronic mark capture in the IMS. Hardware: Raspberry Pi 5, 7" LCD, Li-Po battery, and biometric/barcode readers.
